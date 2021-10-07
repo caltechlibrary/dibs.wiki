@@ -1,6 +1,6 @@
 Help for setting up DIBS
 
-* forthcoming
+* [Migrating the database from DIBS version 0.4 to 0.5](https://github.com/caltechlibrary/dibs/wiki/Migrating-the-database-from-DIBS-version-0.4-to-0.5)
 
 Presentations about DIBS
 
