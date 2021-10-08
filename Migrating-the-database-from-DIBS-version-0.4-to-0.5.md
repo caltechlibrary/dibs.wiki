@@ -19,4 +19,4 @@ Here is a rough sequence of actions that should help reload a database from vers
     ```
     where _`PATH-TO-saved.zip`_ is the path to the `saved.zip` file created in step #2.
 
-This should reload the DIBS database file with the information saved from the previous installation of DIBS.  
+This should add to the DIBS 0.5 database file all the item, person and history saved from the previous installation of DIBS.  It will skip duplicate entries (i.e., items with duplicate barcodes, people with duplicate uname values).
