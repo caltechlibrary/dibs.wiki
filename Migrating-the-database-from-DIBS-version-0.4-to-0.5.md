@@ -12,7 +12,7 @@ Here is a rough sequence of actions that should help reload a database from vers
     ```
     export-data -b saved -f json -z -d PATH-TO-YOUR-EXISTING-DIBS.DB
     ```
-    to produce a file named `saved.zip` in the current directory. Replace _`PATH-TO-YOUR-EXISTING-DIBS.DB`_ with the path to your existing 0.4 DIBS database file, wherever it may be on the computer.  (Note: you can use `export-data` with the 0.4 version of the DIBS database -- it will work with previous versions of DIBS even though it was not introduced until version 0.5.)
+    to produce a file named `saved.zip` in the current directory. Replace _`PATH-TO-YOUR-EXISTING-DIBS.DB`_ with the path to your existing 0.4 DIBS database file, wherever it may be on the computer.  (Note: you can use the new `export-data` program even with the 0.4 version of the DIBS database.)
 3. Assuming the path to your 0.5 database is _`PATH-TO-NEW-DIBS.DB`_, now run
     ```
     import-data -d PATH-TO-NEW-DIBS.DB PATH-TO-saved.zip
