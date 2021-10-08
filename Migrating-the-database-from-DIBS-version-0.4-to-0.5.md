@@ -7,7 +7,7 @@ We provide two scripts in 0.5 that we hope will help with migration. They are l
 
 Here is a rough sequence of actions that should help reload a database from version 0.4 into a version 0.5 installation of DIBS.  This assumes you have already downloaded the version 0.5 distribution of DIBS somewhere on the same computer where you have installed version 0.4.
 
-1. Stop the server process for DIBS
+1. Back up your existing DIBS database file (the one named `dibs.db`, or whatever you configured it to be in your existing `settings.ini` file).
 2. Find `export-data` from the 0.5 distribution of DIBS (it's in the `admin` subdirectory) and run
     ```
     export-data -b saved -f json -z -d PATH-TO-YOUR-EXISTING-DIBS.DB
@@ -17,3 +17,6 @@ Here is a rough sequence of actions that should help reload a database from vers
     ```
     import-data -d PATH-TO-NEW-DIBS.DB PATH-TO-saved.zip
     ```
+    where _`PATH-TO-saved.zip`_ is the path to the `saved.zip` file created in step #2.
+
+This should reload the DIBS database file with the information saved from the previous installation of DIBS.  
