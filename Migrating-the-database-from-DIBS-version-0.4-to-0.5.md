@@ -5,7 +5,8 @@ We provide two scripts in 0.5 that we hope will help with migration. They are l
 * `export-data` can be used to produce CSV or JSON files out of the separate database tables in DIBS. It also has the option `--zip` to produce a single-file archive of everything.  This is particularly useful for migration: run export-data with `--format json --zip` and then use that in combination with `import-data`.
 * `import-data` can be used to import an archive produced by `export-data`, to (re)load a DIBS database.
 
-Here is a rough sequence of actions that should help reload a database from version 0.4 into a version 0.5 installation of DIBS.  This assumes you have already downloaded the version 0.5 distribution somewhere on the same computer where you have installed 0.4.
+Here is a rough sequence of actions that should help reload a database from version 0.4 into a version 0.5 installation of DIBS.  This assumes you have already downloaded the version 0.5 distribution of DIBS somewhere on the same computer where you have installed version 0.4.
 
 1. Stop the server process for DIBS
-2. Find `export-data` from the 0.5 distribution of DIBS and run `export-data -b saved -f json -z -d PATH-TO-YOUR-EXISTING-DIBS.DB` to produce a file named `saved.zip` in the current directory. (You can use `export-data` with the 0.4 version of the DIBS database -- it will work with previous versions of DIBS even though it was not introduced until version 0.5.)
+2. Find `export-data` from the 0.5 distribution of DIBS (it's in the `admin` subdirectory) and run `export-data -b saved -f json -z -d PATH-TO-YOUR-EXISTING-DIBS.DB` to produce a file named `saved.zip` in the current directory. Replace _`PATH-TO-YOUR-EXISTING-DIBS.DB`_ (You can use `export-data` with the 0.4 version of the DIBS database -- it will work with previous versions of DIBS even though it was not introduced until version 0.5.)
+3. 
