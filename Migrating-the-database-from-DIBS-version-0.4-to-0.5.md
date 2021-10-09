@@ -10,12 +10,12 @@ Here is a rough sequence of actions that should help reload a database from vers
 1. If you already have data in your new version 0.5 DIBS database, make a backup copy of that database file (the one named `dibs.db`, or whatever you configured it to be in your existing `settings.ini` file).  This is only a precaution if you have real data in your database; you can skip this if you are starting with a fresh installation of DIBS 0.5.
 2. Find `export-data` from the 0.5 distribution of DIBS (it's in the `admin` subdirectory) and run 
     ```
-    export-data --base-name saved --database PATH-TO-YOUR-EXISTING-DIBS.DB
+    export-data --base-name saved  --database PATH-TO-YOUR-EXISTING-DIBS.DB
     ```
     to produce a file named `saved.zip` in the current directory. Replace _`PATH-TO-YOUR-EXISTING-DIBS.DB`_ with the path to your existing 0.4 DIBS database file, wherever it may be on the computer.  (Note: you can use the new `export-data` program even with the 0.4 version of the DIBS database.)
 3. Go to your DIBS 0.5 installation, and assuming the path to your 0.5 database is _`PATH-TO-NEW-DIBS.DB`_, now run
     ```
-    import-data --database PATH-TO-NEW-DIBS.DB PATH-TO-saved.zip
+    import-data --database PATH-TO-NEW-DIBS.DB  PATH-TO-saved.zip
     ```
     where _`PATH-TO-saved.zip`_ is the path to the `saved.zip` file created in step #2.
 
